@@ -343,6 +343,24 @@ jobs:
                 type: default
                 dirname: ""
                 yamlfile: ""
+          - machine: iq-9075-evk
+            distro:
+                name: qcom-distro-sota-sealed
+                yamlfile: ':ci/qcom-distro-sota-sealed.yml'
+                profile: full
+            kernel:
+                type: default
+                dirname: ""
+                yamlfile: ""
+          - machine: rb3gen2-core-kit
+            distro:
+                name: qcom-distro-sota-sealed
+                yamlfile: ':ci/qcom-distro-sota-sealed.yml'
+                profile: full
+            kernel:
+                type: default
+                dirname: ""
+                yamlfile: ""
     uses: $/.github/workflows/compile.yml
     with:
       name: ${{ matrix.machine }}/${{ matrix.distro.name }}${{ matrix.kernel.dirname }}
